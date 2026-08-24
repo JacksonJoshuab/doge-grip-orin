@@ -1,0 +1,1 @@
+Bean Dip Bank GitHub Pages deployment uses the direct standalone app so hash navigation works in Safari.
