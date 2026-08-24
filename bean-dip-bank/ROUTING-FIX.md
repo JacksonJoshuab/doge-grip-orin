@@ -1,0 +1,1 @@
+Bean Dip Bank uses hash navigation so Home, Garage, Loan, Bank, Invest, Learn, Guardian, and Sources stay inside the GitHub Pages project path.
